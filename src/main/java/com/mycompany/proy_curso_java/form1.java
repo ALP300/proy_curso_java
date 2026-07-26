@@ -38,13 +38,13 @@ public class form1 extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 48)); // NOI18N
-        jLabel1.setText("número 2: ");
+        jLabel1.setText("ASISTENCIA:");
 
         jLabel2.setFont(new java.awt.Font("Segoe UI", 0, 48)); // NOI18N
         jLabel2.setText("EJERCICIO 1");
 
         jLabel3.setFont(new java.awt.Font("Segoe UI", 0, 48)); // NOI18N
-        jLabel3.setText("número 1: ");
+        jLabel3.setText("NOTA:");
 
         btnProcesar.setText("PROCESAR");
         btnProcesar.addActionListener(new java.awt.event.ActionListener() {
@@ -123,16 +123,22 @@ public class form1 extends javax.swing.JFrame {
         //txtA.append("La resta de los 2 números es: "+resta+"\n");
         //txtA.append("La division de los 2 números es: "+div+"\n");
         //txtA.append("La multiplicación de los 2 números es: "+mult);
-        int nota= Integer.parseInt(txtNumero1.getText());
-        if(nota>=18){
-            txtA.setText("BECA COMPLETA");
-        } else if(nota>=16){
-            txtA.setText("MEDIA BECA");
-        } else if(nota>=14){
-            txtA.setText("1/4 BECA");
-        } else{
-            txtA.setText("No tiene beca");
-        }
+        //int nota= Integer.parseInt(txtNumero1.getText());
+        //int asist= Integer.parseInt(txtNumero2.getText());
+        //if(nota>=18 && asist==100){
+       //     txtA.setText("BECA COMPLETA");
+        //} else if(nota>=16 || asist==100){
+       //     txtA.setText("MEDIA BECA");
+       // } else if(nota>=14){
+       //     txtA.setText("1/4 BECA");
+       // } else{
+       //     txtA.setText("No tiene beca");
+       // }
+       for(int i=0; i<=10; i++){
+           if(i%2==0){
+               txtA.append("Los pares son: "+i+"\n");
+           }
+       }
     }//GEN-LAST:event_btnProcesarActionPerformed
 
     /**
